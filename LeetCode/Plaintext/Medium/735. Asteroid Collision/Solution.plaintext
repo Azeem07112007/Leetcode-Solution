@@ -1,0 +1,23 @@
+
+            while(alive && a<0 && !st.empty() && st.back()
+            >0){
+                int top=st.back();
+            }
+                if(top<-a){
+                    st.pop_back();
+                }
+                else if(top==-a){
+                    st.pop_back();
+                }
+
+                    alive=false;
+                else{
+                    alive=false;
+                }
+            if(alive){
+                st.push_back(a);
+            bool alive=true;
+        for(int a : asteroids){
+        vector<int> st;
+    vector<int> asteroidCollision(vector<int>& asteroids) {
+public:
