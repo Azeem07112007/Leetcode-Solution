@@ -1,8 +1,8 @@
 # 📝 735. Asteroid Collision (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/asteroid-collision/?envType=study-plan-v2&envId=leetcode-75)
+🔗 [Problem Link](https://leetcode.com/problems/asteroid-collision/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Plaintext-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
 ### 💡 Tags
 Array, Stack, Simulation
@@ -21,7 +21,7 @@ For each asteroid, the absolute value represents its size, and the sign represen
 
 Find out the state of the asteroids after all collisions. If two asteroids meet, the smaller one will explode. If both are the same size, both will explode. Two asteroids moving in the same direction will never meet.
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: asteroids = [5,10,-5]
