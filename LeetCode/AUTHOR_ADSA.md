@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 2 / 65 (3.1%)
+- **Completed:** 3 / 65 (4.6%)
 
 ---
 
@@ -22,7 +22,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Remove Nth Node From End of List
 - [ ] Rotate List
 - [ ] Reverse Linked List II
-- [ ] Odd Even Linked List
+- [x] [Odd Even Linked List](./C++/Medium/328. Odd Even Linked List/)
 - [ ] Merge In Between Linked Lists
 - [ ] Swapping Nodes in a Linked List
 - [x] [Delete the Middle Node of a Linked List](./C++/Medium/2216. Delete the Middle Node of a Linked List/)
