@@ -1,6 +1,6 @@
 # 📝 328. Odd Even Linked List (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/odd-even-linked-list/?envType=study-plan-v2&envId=leetcode-75)
+🔗 [Problem Link](https://leetcode.com/problems/odd-even-linked-list/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
