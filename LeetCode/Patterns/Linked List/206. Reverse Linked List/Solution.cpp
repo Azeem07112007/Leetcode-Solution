@@ -11,20 +11,16 @@
 class Solution {
 public:
     ListNode* reverseList(ListNode* head) {
-    struct ListNode* prev=NULL;
-    struct ListNode* curr=head;
-    struct ListNode* next=NULL;
-    if(head==NULL){
-        return NULL;
-    }
-    while(curr!=NULL){
-    next=curr->next;
-    curr->next=prev;
-    prev=curr;
-    curr=next;
-    head=prev;
-    }
-    return prev;
+        ListNode* prev=nullptr;
+        ListNode* curr=head;
+        
+        while(curr!=nullptr){
+            ListNode* nextNode=curr->next;
+            curr->next=prev;
+            prev=curr;
+            curr=nextNode;
+        }
 
+        return prev;
     }
 };
