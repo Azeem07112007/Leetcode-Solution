@@ -76,7 +76,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Lowest Common Ancestor of a Binary Search Tree
 - [ ] Binary Tree Level Order Traversal
 - [ ] Binary Tree Right Side View
-- [x] [Count Good Nodes in Binary Tree](./C++/Medium/1448. Count Good Nodes in Binary Tree/)
+- [x] [Count Good Nodes in Binary Tree](./C++/Medium/1544. Count Good Nodes in Binary Tree/)
 - [ ] Validate Binary Search Tree
 - [ ] Kth Smallest Element in a BST
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
