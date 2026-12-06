@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 7 / 238 (2.9%)
+- **Completed:** 8 / 238 (3.4%)
 
 ---
 
@@ -195,7 +195,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Reverse Vowels of a String
 - [ ] Longest Substring Without Repeating Characters
 - [ ] Jewels and Stones
-- [ ] Find the Difference
+- [x] [Find the Difference](./C++/Easy/389. Find the Difference/)
 - [ ] Ransom Note
 - [ ] Check Two String Arrays Are Equivalent
 - [ ] Delete Capital Letters Check
