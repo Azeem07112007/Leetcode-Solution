@@ -1,6 +1,6 @@
 # 📝 442. Find All Duplicates in an Array (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-all-duplicates-in-an-array/?envType=problem-list-v2&envId=sorting)
+🔗 [Problem Link](https://leetcode.com/problems/find-all-duplicates-in-an-array/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -8,8 +8,8 @@
 Array, Hash Table, Sorting
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 2 ms
+- **Memory:** 48.5 MB
 
 ---
 
@@ -19,7 +19,7 @@ Given an integer array  `nums`  of length  `n`  where all the integers of  `nums
 
 You must write an algorithm that runs in  `O(n)`  time and uses only  *constant*  auxiliary space, excluding the space needed to store the output
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [4,3,2,7,8,2,3,1]
