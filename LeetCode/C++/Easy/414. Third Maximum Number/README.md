@@ -19,7 +19,7 @@ You are given an integer array  `nums` .
 
 Return the  **third distinct maximum**  number in this array. If the third  **maximum**  does not exist, return the  **maximum**  number.
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [3,2,1]
