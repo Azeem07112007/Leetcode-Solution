@@ -8,8 +8,8 @@
 Two Pointers, String
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 3 ms
+- **Memory:** 12.9 MB
 
 ---
 
@@ -19,7 +19,7 @@ Given a binary string  `s` , return the number of non-empty substrings that have
 
 Substrings that occur multiple times are counted the number of times they occur.
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: s = "00110011"
