@@ -19,7 +19,7 @@ Given a binary string  `s` , return the number of non-empty substrings that have
 
 Substrings that occur multiple times are counted the number of times they occur.
 
-**Example 1:**
+OriginalC++ **Example 1:**
 
 ```
 Input: s = "00110011"
