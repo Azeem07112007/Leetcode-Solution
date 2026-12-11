@@ -32,7 +32,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Hash Map & String
 - [x] [Group Anagrams](./C++/Medium/49. Group Anagrams/)
-- [x] [Longest Consecutive Sequence](./C++/Medium/128. Longest Consecutive Sequence/)
+- [x] [Longest Consecutive Sequence](./C++/Medium/Longest Consecutive Sequence/)
 - [x] [Valid Parentheses](./C++/Easy/20. Valid Parentheses/)
 - [ ] Decode String
 - [ ] Valid Palindrome
