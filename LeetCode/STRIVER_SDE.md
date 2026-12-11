@@ -29,7 +29,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Unique Paths](./C++/Medium/62. Unique Paths/)
 - [ ] Two Sum
 - [ ] 4Sum
-- [x] [Longest Consecutive Sequence](./C++/Medium/Longest Consecutive Sequence/)
+- [x] [Longest Consecutive Sequence](./C++/Medium/128. Longest Consecutive Sequence/)
 - [ ] Longest Substring Without Repeating Characters
 
 ### 📂 Linked List
