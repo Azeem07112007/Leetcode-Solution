@@ -244,7 +244,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Decode String
 - [ ] Maximum Product of Word Lengths
 - [ ] Flip Bit
-- [x] [Maximum Number of Balloons](./C++/Easy/Maximum Number of Balloons/)
+- [x] [Maximum Number of Balloons](./C++/Easy/1297. Maximum Number of Balloons/)
 
 ### 📂 PART  2: PURE MATRIX SIMULATION PROBLEMS
 - [ ] clockwise
