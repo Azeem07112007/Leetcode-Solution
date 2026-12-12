@@ -1,6 +1,6 @@
 # 📝 49. Group Anagrams (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/group-anagrams/?envType=problem-list-v2&envId=sorting)
+🔗 [Problem Link](https://leetcode.com/problems/group-anagrams/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -8,8 +8,8 @@
 Array, Hash Table, String, Sorting
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 10 ms
+- **Memory:** 22.9 MB
 
 ---
 
@@ -17,7 +17,7 @@ Array, Hash Table, String, Sorting
 
 Given an array of strings  `strs` , group the anagrams together. You can return the answer in  **any order** .
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 **Input:**  strs = ["eat","tea","tan","ate","nat","bat"]
 
