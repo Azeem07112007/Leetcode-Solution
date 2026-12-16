@@ -1,0 +1,61 @@
+# 📝 1484. Linked List in Binary Tree (LeetCode)
+
+🔗 [Problem Link](https://leetcode.com/problems/linked-list-in-binary-tree/)
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
+
+### 💡 Tags
+Linked List, Tree, Depth-First Search, Binary Tree
+
+### 🚀 Performance
+- **Runtime:** N/A
+- **Memory:** N/A
+
+---
+
+### 📜 Problem Description
+
+Given a binary tree  `root`  and a linked list with  `head`  as the first node.
+
+Return True if all the elements in the linked list starting from the  `head`  correspond to some  *downward path*  connected in the binary tree otherwise return False.
+
+In this context downward path means a path that starts at some node and goes downwards.
+
+**Example 1:**
+
+**![image](https://assets.leetcode.com/uploads/2020/02/12/sample_1_1720.png)**
+
+```
+Input: head = [4,2,8], root = [1,4,4,null,2,2,null,1,null,6,8,null,null,null,null,1,3]
+Output: true
+Explanation: Nodes in blue form a subpath in the binary Tree.  
+
+```
+
+**Example 2:**
+
+**![image](https://assets.leetcode.com/uploads/2020/02/12/sample_2_1720.png)**
+
+```
+Input: head = [1,4,2,6], root = [1,4,4,null,2,2,null,1,null,6,8,null,null,null,null,1,3]
+Output: true
+
+```
+
+**Example 3:**
+
+```
+Input: head = [1,4,2,6,8], root = [1,4,4,null,2,2,null,1,null,6,8,null,null,null,null,1,3]
+Output: false
+Explanation: There is no path in the binary tree that contains all the elements of the linked list from head.
+
+```
+
+**Constraints:**
+
+	
+- The number of nodes in the tree will be in the range  `[1, 2500]` .
+	
+- The number of nodes in the list will be in the range  `[1, 100]` .
+	
+- `1 <= Node.val <= 100`  for each node in the linked list and binary tree.
