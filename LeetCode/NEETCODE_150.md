@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 13 / 150 (8.7%)
+- **Completed:** 14 / 150 (9.3%)
 
 ---
 
@@ -75,7 +75,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Subtree of Another Tree
 - [ ] Lowest Common Ancestor of a Binary Search Tree
 - [ ] Binary Tree Level Order Traversal
-- [ ] Binary Tree Right Side View
+- [x] [Binary Tree Right Side View](./C++/Medium/Binary Tree Right Side View/)
 - [x] [Count Good Nodes in Binary Tree](./C++/Medium/1544. Count Good Nodes in Binary Tree/)
 - [ ] Validate Binary Search Tree
 - [ ] Kth Smallest Element in a BST
