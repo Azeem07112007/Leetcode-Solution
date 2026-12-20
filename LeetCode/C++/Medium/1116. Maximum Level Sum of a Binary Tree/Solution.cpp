@@ -13,7 +13,7 @@ class Solution {
 public:
     int maxLevelSum(TreeNode* root) {
         queue<TreeNode*>q;
-        q.push(root)
+        q.push(root);
 
         int maxSum=INT_MIN;
         int ansLevel=1;
