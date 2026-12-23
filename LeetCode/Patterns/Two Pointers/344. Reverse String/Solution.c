@@ -4,11 +4,12 @@ void reverseString(char* s, int sSize)
     int right = sSize - 1;
 
     while (left < right) {
-
+        // Swap characters at left and right pointers
         char temp = s[left];
         s[left] = s[right];
         s[right] = temp;
 
+        // Move pointers inwards
         left++;
         right--;
     }
